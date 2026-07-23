@@ -1,16 +1,134 @@
-# React + Vite
+# 📝 React Todo List
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern and responsive Todo List application built with **React** and **Vite** that allows users to efficiently manage daily tasks with persistent local storage, inline editing, task completion tracking, and an intuitive user interface.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## ✨ Features
 
-## React Compiler
+- ➕ Add New Tasks
+- ✏️ Edit Existing Tasks
+- 🗑️ Delete Tasks
+- ✅ Mark Tasks as Complete
+- 🔄 Undo Completed Tasks
+- 💾 Local Storage Persistence
+- 🚫 Duplicate Task Validation
+- ⚠️ Empty Input Validation
+- 📊 Automatic Update Counter
+- 📱 Responsive User Interface
+- ⚡ Fast Performance with Vite
+- ⏱️ Timer Component for Practice
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+## 🛠️ Tech Stack
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### Frontend
+
+- React
+- Vite
+- JavaScript
+- CSS3
+- Local Storage API
+
+---
+
+## 📂 Project Structure
+
+```
+Todo-List/
+│
+├── src/
+│   ├── App.jsx
+│   ├── ToDoList.jsx
+│   ├── Timer.jsx
+│   ├── main.jsx
+│   └── index.css
+│
+├── package.json
+├── vite.config.js
+└── README.md
+```
+
+---
+
+## 🚀 Getting Started
+
+### Clone the Repository
+
+```bash
+git clone https://github.com/your-username/react-todo-list.git
+```
+
+### Navigate to the Project
+
+```bash
+cd react-todo-list
+```
+
+### Install Dependencies
+
+```bash
+npm install
+```
+
+### Run Development Server
+
+```bash
+npm run dev
+```
+
+### Build for Production
+
+```bash
+npm run build
+```
+
+---
+
+## 📌 Core Functionalities
+
+- Task Management (CRUD)
+- Local Storage Persistence
+- Task Completion Tracking
+- Inline Editing
+- Duplicate Prevention
+- Responsive Layout
+
+---
+
+## 🎯 Learning Outcomes
+
+- React Components
+- React Hooks (`useState`, `useEffect`, `useRef`)
+- State Management
+- Local Storage
+- Event Handling
+- Conditional Rendering
+
+---
+
+## 🚀 Future Improvements
+
+- Task Categories
+- Due Dates
+- Dark Mode
+- Drag & Drop
+- Search & Filter
+- Backend Integration
+
+---
+
+## 👨‍💻 Author
+
+**Lenin Joseph**
+
+Full Stack MERN Developer
+
+GitHub: https://github.com/Lenin838
+
+---
+
+## ⭐ Support
+
+If you found this project helpful, consider giving it a ⭐ on GitHub.
